@@ -157,6 +157,9 @@ function esc(str) {
 }
 
 function getSimpleIconPath(slug) {
+  if (slug === 'linkedin') {
+    return 'M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z';
+  }
   const key = 'si' + slug.charAt(0).toUpperCase() + slug.slice(1);
   const icon = simpleIcons[key];
   if (icon && icon.path) return icon.path;
@@ -187,23 +190,23 @@ function svgWrap({ width, height, title, palette, fontCss, extraCss, body }) {
     text { font-family: 'JB', ui-monospace, monospace; }
     .card-bg { fill: ${palette.bg}; stroke: ${palette.border}; stroke-width: 1.5; }
     @keyframes sqPop {
-      0%, 6% { opacity: 0.14; transform: scale(0.72); }
-      14%, 82% { opacity: 1; transform: scale(1); }
-      90%, 100% { opacity: 0.14; transform: scale(0.72); }
+      0%, 2% { opacity: 0.35; transform: scale(0.84); }
+      10%, 90% { opacity: 1; transform: scale(1); }
+      96%, 100% { opacity: 0.35; transform: scale(0.84); }
     }
     @keyframes rowSlide {
-      0%, 5% { opacity: 0; transform: translateY(6px); }
-      14%, 82% { opacity: 1; transform: translateY(0); }
-      90%, 100% { opacity: 0; transform: translateY(6px); }
+      0%, 2% { opacity: 0.35; transform: translateY(4px); }
+      10%, 90% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.35; transform: translateY(4px); }
     }
     @keyframes tileFlip {
-      0%, 5% { opacity: 0; transform: scaleY(0.2); }
-      15%, 82% { opacity: 1; transform: scaleY(1); }
-      90%, 100% { opacity: 0; transform: scaleY(0.2); }
+      0%, 2% { opacity: 0.35; transform: scaleY(0.7); }
+      10%, 90% { opacity: 1; transform: scaleY(1); }
+      96%, 100% { opacity: 0.35; transform: scaleY(0.7); }
     }
-    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s ease-in-out infinite; }
-    .rw { animation: rowSlide 12s ease-in-out infinite; }
-    .tl { transform-box: fill-box; transform-origin: center; animation: tileFlip 12s ease-in-out infinite; }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 8s ease-in-out infinite; }
+    .rw { animation: rowSlide 8s ease-in-out infinite; }
+    .tl { transform-box: fill-box; transform-origin: center; animation: tileFlip 8s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .sq, .rw, .tl { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
@@ -368,14 +371,16 @@ async function renderStack(mode) {
     const row = Math.floor(idx / 8);
     const x = 34 + col * 153;
     const y = 66 + row * 94;
-    const delay = (idx * 0.08).toFixed(2);
+    const delay = (idx * 0.05).toFixed(2);
     const iconPath = getSimpleIconPath(tool.slug);
-    tiles += `<g class="tl" style="animation-delay:${delay}s" transform="translate(${x}, ${y})">
-      <rect width="138" height="80" rx="12" fill="${p.surface}" stroke="${p.border}" />
-      <g transform="translate(57, 14) scale(1)">
-        <path d="${iconPath}" fill="${idx % 2 === 0 ? p.accent : PALETTES.green[mode].accent}" />
+    tiles += `<g transform="translate(${x}, ${y})">
+      <g class="tl" style="animation-delay:${delay}s">
+        <rect width="138" height="80" rx="12" fill="${p.surface}" stroke="${p.border}" />
+        <g transform="translate(57, 14)">
+          <path d="${iconPath}" fill="${idx % 2 === 0 ? p.accent : PALETTES.green[mode].accent}" />
+        </g>
+        <text x="69" y="64" text-anchor="middle" font-size="13" fill="${p.text}">${esc(tool.name)}</text>
       </g>
-      <text x="69" y="64" text-anchor="middle" font-size="13" fill="${p.text}">${esc(tool.name)}</text>
     </g>`;
   });
 

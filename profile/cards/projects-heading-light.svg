@@ -5,23 +5,23 @@
     text { font-family: 'JB', ui-monospace, monospace; }
     .card-bg { fill: #FBF6F1; stroke: #EAD8C7; stroke-width: 1.5; }
     @keyframes sqPop {
-      0%, 6% { opacity: 0.14; transform: scale(0.72); }
-      14%, 82% { opacity: 1; transform: scale(1); }
-      90%, 100% { opacity: 0.14; transform: scale(0.72); }
+      0%, 2% { opacity: 0.35; transform: scale(0.84); }
+      10%, 90% { opacity: 1; transform: scale(1); }
+      96%, 100% { opacity: 0.35; transform: scale(0.84); }
     }
     @keyframes rowSlide {
-      0%, 5% { opacity: 0; transform: translateY(6px); }
-      14%, 82% { opacity: 1; transform: translateY(0); }
-      90%, 100% { opacity: 0; transform: translateY(6px); }
+      0%, 2% { opacity: 0.35; transform: translateY(4px); }
+      10%, 90% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0.35; transform: translateY(4px); }
     }
     @keyframes tileFlip {
-      0%, 5% { opacity: 0; transform: scaleY(0.2); }
-      15%, 82% { opacity: 1; transform: scaleY(1); }
-      90%, 100% { opacity: 0; transform: scaleY(0.2); }
+      0%, 2% { opacity: 0.35; transform: scaleY(0.7); }
+      10%, 90% { opacity: 1; transform: scaleY(1); }
+      96%, 100% { opacity: 0.35; transform: scaleY(0.7); }
     }
-    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 12s ease-in-out infinite; }
-    .rw { animation: rowSlide 12s ease-in-out infinite; }
-    .tl { transform-box: fill-box; transform-origin: center; animation: tileFlip 12s ease-in-out infinite; }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqPop 8s ease-in-out infinite; }
+    .rw { animation: rowSlide 8s ease-in-out infinite; }
+    .tl { transform-box: fill-box; transform-origin: center; animation: tileFlip 8s ease-in-out infinite; }
     @media (prefers-reduced-motion: reduce) {
       .sq, .rw, .tl { animation: none !important; opacity: 1 !important; transform: none !important; }
     }
