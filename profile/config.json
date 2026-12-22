@@ -33,22 +33,22 @@
     }
   ],
   "stack": [
-    { "name": "React", "slug": "react" },
-    { "name": "TypeScript", "slug": "typescript" },
-    { "name": "Vite", "slug": "vite" },
-    { "name": "Tailwind", "slug": "tailwindcss" },
-    { "name": "Python", "slug": "python" },
-    { "name": "FastAPI", "slug": "fastapi" },
-    { "name": "Express", "slug": "express" },
-    { "name": "Supabase", "slug": "supabase" },
-    { "name": "Kotlin", "slug": "kotlin" },
-    { "name": "Android", "slug": "android" },
-    { "name": "Gemini", "slug": "googlegemini" },
     { "name": "Ollama", "slug": "ollama" },
+    { "name": "Gemini", "slug": "googlegemini" },
+    { "name": "Hugging Face", "slug": "huggingface" },
+    { "name": "Kaggle", "slug": "kaggle" },
+    { "name": "n8n", "slug": "n8n" },
     { "name": "Streamlit", "slug": "streamlit" },
-    { "name": "Git", "slug": "git" },
+    { "name": "Supabase", "slug": "supabase" },
     { "name": "Vercel", "slug": "vercel" },
-    { "name": "C++", "slug": "cplusplus" }
+    { "name": "Firebase", "slug": "firebase" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "GH Actions", "slug": "githubactions" },
+    { "name": "Python", "slug": "python" },
+    { "name": "HTML5", "slug": "html5" },
+    { "name": "Android", "slug": "android" }
   ],
   "projects": [
     {
