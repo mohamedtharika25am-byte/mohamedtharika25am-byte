@@ -1,0 +1,105 @@
+{
+  "username": "mohamedtharika25am-byte",
+  "headerName": "MOHAMED",
+  "headerSubName": "THARIK A",
+  "displayName": "Mohamed Tharik A",
+  "role": "Fullstack Developer, DevOps & ML Engineer · B.E. CSE (AI & ML)",
+  "location": "Coimbatore, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 0.28,
+      "top": 0.02,
+      "width": 0.40,
+      "height": 0.40
+    }
+  },
+  "about": [
+    {
+      "date": "Now",
+      "message": "Building KIRAHT AI (local Ollama + Gemini HUD)"
+    },
+    {
+      "date": "This week",
+      "message": "Learning DevOps, FastAPI & applied ML systems"
+    },
+    {
+      "date": "Last month",
+      "message": "Shipped Syllabus-2-Slides & Surprise Ungaluku"
+    },
+    {
+      "date": "2025",
+      "message": "Started coding & building apps at KGiSL Institute"
+    }
+  ],
+  "stack": [
+    { "name": "React", "slug": "react" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Vite", "slug": "vite" },
+    { "name": "Tailwind", "slug": "tailwindcss" },
+    { "name": "Python", "slug": "python" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "Express", "slug": "express" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "Kotlin", "slug": "kotlin" },
+    { "name": "Android", "slug": "android" },
+    { "name": "Gemini", "slug": "googlegemini" },
+    { "name": "Ollama", "slug": "ollama" },
+    { "name": "Streamlit", "slug": "streamlit" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Vercel", "slug": "vercel" },
+    { "name": "C++", "slug": "cplusplus" }
+  ],
+  "projects": [
+    {
+      "name": "KIRAHT-AI",
+      "url": "https://github.com/mohamedtharika25am-byte/KIRAHT-AI",
+      "description": "Personal AI assistant with Ollama + Gemini failover, voice HUD & Windows automation.",
+      "language": "Python",
+      "tags": ["FastAPI", "Ollama", "Gemini"]
+    },
+    {
+      "name": "Kaiko",
+      "url": "https://github.com/mohamedtharika25am-byte/Kaiko",
+      "description": "Discreet offline Android Emergency SOS app with multi-guardian SMS escalation.",
+      "language": "Kotlin",
+      "tags": ["Android SDK", "Coroutines", "SMS"]
+    },
+    {
+      "name": "SurpriseUngaluk",
+      "url": "https://github.com/mohamedtharika25am-byte/SurpriseUngaluk",
+      "description": "Interactive celebration web app with games, timed unlocks & Gemini wishes.",
+      "language": "TypeScript",
+      "tags": ["React 19", "Supabase", "Vercel"]
+    },
+    {
+      "name": "Syllabus-2-Slides",
+      "url": "https://github.com/mohamedtharika25am-byte/Syllabus-2-Slides",
+      "description": "Turns math PDF syllabi into editable .pptx slide decks with LaTeX & SSE progress.",
+      "language": "Python",
+      "tags": ["FastAPI", "python-pptx", "SSE"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "slug": "github",
+      "url": "https://github.com/mohamedtharika25am-byte"
+    },
+    {
+      "label": "LinkedIn",
+      "slug": "linkedin",
+      "url": "https://www.linkedin.com/in/mohamed-tharik-10842b380"
+    },
+    {
+      "label": "Portfolio",
+      "slug": "vercel",
+      "url": "https://portfolio-roan-ten-95.vercel.app/"
+    },
+    {
+      "label": "Email",
+      "slug": "gmail",
+      "url": "mailto:tharikkiraht2711@gmail.com"
+    }
+  ]
+}
